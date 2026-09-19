@@ -1,0 +1,8 @@
+VISTA MAR RESIDENCIAL
+
+Substitua index.html, style.css e script.js pelos arquivos desta entrega.
+Mantenha a pasta assets original ao lado de index.html, com os mesmos nomes de imagens.
+As imagens não foram anexadas nesta tarefa e não estão incluídas no ZIP.
+
+Alterações: conteúdo mais amplo no desktop; hero com fotografia contida e acesso ao lightbox; espaçamentos equilibrados; composição das fotos e flats revisada; seção do mar com foto lateral no desktop.
+Menu, links, galeria, animações e identidade visual preservados.
